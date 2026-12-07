@@ -1,0 +1,14 @@
+{
+  "name": "definitions",
+  "description": "The definitions mod for Claude Code: hoverable definitions for every term and formula you ask about.",
+  "owner": {
+    "name": "Brayden"
+  },
+  "plugins": [
+    {
+      "name": "definitions",
+      "source": "./",
+      "description": "Highlights terms and formulas you asked Claude to define, with a hover card explaining each one."
+    }
+  ]
+}

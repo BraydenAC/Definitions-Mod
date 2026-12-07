@@ -1,0 +1,9 @@
+{
+  "name": "definitions",
+  "version": "0.1.0",
+  "description": "Highlights terms and formulas you asked Claude to define, with a hover card explaining each one.",
+  "author": { "name": "Brayden" },
+  "license": "MIT",
+  "keywords": ["definitions", "glossary", "highlight", "formulas", "learning"],
+  "types": "./types/index.d.ts"
+}
